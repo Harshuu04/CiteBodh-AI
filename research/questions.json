@@ -1,0 +1,20 @@
+[
+  ["What is supervised learning?", "Machine Learning Fundamentals", 1],
+  ["Why does overfitting hurt generalization?", "Machine Learning Fundamentals", 2],
+  ["What does the learning rate control in gradient descent?", "Machine Learning Fundamentals", 3],
+  ["How does precision differ from recall?", "Machine Learning Fundamentals", 4],
+  ["How do we discourage overly complex models?", "Machine Learning Fundamentals", 2],
+  ["Which technique groups unlabeled observations?", "Machine Learning Fundamentals", 1],
+  ["How does TCP ensure reliable delivery?", "Computer Networks", 2],
+  ["What is the function of DNS?", "Computer Networks", 3],
+  ["Which layer carries frames?", "Computer Networks", 1],
+  ["How do I look up the number for a website?", "Computer Networks", 3],
+  ["What does a foreign key reference?", "Database Management Systems", 1],
+  ["What is normalization?", "Database Management Systems", 2],
+  ["Which transaction property ensures durability?", "Database Management Systems", 3],
+  ["Which rule guarantees all or nothing changes?", "Database Management Systems", 3],
+  ["What is round robin scheduling?", "Operating Systems", 1],
+  ["What is a page fault in virtual memory?", "Operating Systems", 2],
+  ["Which conditions are necessary for deadlock?", "Operating Systems", 3],
+  ["How can threads avoid waiting forever for each other?", "Operating Systems", 3]
+]

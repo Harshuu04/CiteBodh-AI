@@ -1,0 +1,15 @@
+{
+  "questions": 18,
+  "k": 3,
+  "embedding_model": null,
+  "methods": {
+    "bm25": {
+      "top1_accuracy": 0.94444,
+      "precision": 0.31481,
+      "recall": 0.94444,
+      "f1": 0.47222,
+      "hit_rate": 0.94444,
+      "retrieval_ms": 0.79939
+    }
+  }
+}
